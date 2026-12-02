@@ -38,7 +38,7 @@
 **[쿠킹테이블](https://github.com/yeaseunglee96/cookingtable)** · 요리 영상을 AI 가 단계별로 나누는 앱<br>
 <sub>2026.10 – 11 · 6인 팀 · SSAFY 자율 프로젝트(조리 로봇 기업 연계)</sub>
 
-요리 영상을 찍으면 AI 가 조리 단계를 나누고, 결과를 블로그 글과 숏폼으로 [YouTube](https://www.youtube.com/@cookingtablekr) · [Blogger](https://robotable-cookingtable.blogspot.com/) 등에 자동 게시합니다.
+요리 영상을 찍으면 AI 가 조리 단계를 나누고, 결과를 블로그 글과 숏폼으로 [YouTube](https://www.youtube.com/@cookingtablekr) · [Instagram](https://www.instagram.com/cooking._.table/) 등에 자동 게시합니다.
 
 **맡은 역할** 앱(대용량 영상 청크 업로드), 앱 서버(인증 · 기록 API · 숏폼 렌더러 · SNS 4채널 게시), AI 비용 절감안 검증
 
