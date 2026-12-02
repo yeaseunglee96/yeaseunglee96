@@ -1,92 +1,180 @@
-<div align="center">
+### 안녕하세요, 만든 것이 실제로 돌아가는지 끝까지 확인하는 개발자 이예승입니다 👋
 
-# 안녕하세요, 이예승입니다 👋
+앱 · 백엔드 · 인프라 · PM 을 맡아 왔습니다.<br>
+테스트가 통과해도 실제 휴대폰과 운영 서버에서 다시 확인합니다. 휴대폰에서만 사진이 올라가지 않던 문제는 서버 기록으로 원인을 좁혀 고쳤고, 배포하다 서비스가 멈추던 문제는 배포 전 검사를 넣어 다시 생기지 않게 막았습니다.
 
-**기획부터 배포·운영까지, 서비스를 끝까지 띄우는 개발자**
+정치외교학을 전공하고 미국 물류, 해외영업, 디지털 마케팅 현장에서 일했습니다. 데이터로 원인을 찾던 경험을 직접 서비스를 만드는 일로 잇고 싶어 SSAFY 에 들어왔고, 1년 동안 프로젝트 3개를 해 모두 우수상을 받았습니다. 그중 여행 앱은 Google Play · App Store 에 출시해 운영했습니다.
 
-인프라 · 배포 · 백엔드 · QA · 기획 · 프론트엔드
+구현에는 AI 코딩 도구(Claude Code)를 썼고, 문제 정의 · 해결 방식 선택 · 결과 검토 · 실제 환경 확인은 직접 했습니다.
 
-삼성 청년 SW·AI 아카데미(SSAFY) 15기
+- 🎓 부산대 정치외교학 · SSAFY 15기 부울경 캠퍼스 지역대표 · ADsP · SQLD
+- 🔗 [포트폴리오](https://yeaseunglee96.github.io/) · [LinkedIn](https://www.linkedin.com/in/yeaseunglee/) · [yeaseung.lee96@gmail.com](mailto:yeaseung.lee96@gmail.com)
 
-</div>
+<br>
 
----
+### 프로젝트
 
-## 🍳 쿠킹테이블 Cooking Table — [`yeaseunglee96/cookingtable`](https://github.com/yeaseunglee96/cookingtable)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/yeaseunglee96/gabolle"><img src="assets/gabolle.jpg" alt="가볼래 시작 화면, AI 가 짠 코스와 도보 경로, 장소 상세 화면"></a>
 
-> 요리하면서 찍으면 레시피 카드가 완성되는 앱 — AI 가 조리 영상을 단계별로 나누고, 블로그 글과 숏폼으로 자동 게시한다
+**[가볼래](https://github.com/yeaseunglee96/gabolle)** · 부산 방문 외국인을 위한 AI 도보 일정 앱<br>
+<sub>2026.08 ~ 10 · 6인 팀 · SSAFY 특화 프로젝트</sub>
 
-[![YouTube](https://img.shields.io/badge/YouTube-Shorts_자동_게시-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@cookingtablekr)
-[![Blogger](https://img.shields.io/badge/Blogger-글_자동_게시-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://robotable-cookingtable.blogspot.com/)
+날짜 · 취향 · 이동 조건(경사 · 그늘)을 넣으면 AI 가 도보 일정과 경로를 지도에 보여 줍니다. 6개 언어, [Google Play](https://play.google.com/store/apps/details?id=com.gabolle.app) · [App Store](https://apps.apple.com/kr/app/id6811252919) 출시(1.0.7).
 
-**SSAFY 자율 프로젝트(기업 연계)** · 2026.10 – 2026.11 · 6인 · 맡은 일: **연구(S2 프레임 선별) · 앱 · 숏폼 · SNS 게시 · QA**
+**맡은 역할** PM, 배포 파이프라인 · 서버 인프라, 앱 출시 · 심사 대응, 출시 후 챗봇 RAG
 
-- **영상 분석 연구** — VLM 에 보낼 프레임을 줄이는 규칙을 시뮬레이션으로 제안한 뒤, 실제 Gemini 판독(310회·617회)과 짝 부트스트랩으로 검증해 시뮬레이션이 손실을 약 2배 과소평가함을 확인하고 기각
-- **앱** — 기획서 작성, PWA → Expo(React Native) 전환, 16MB 조각 이어 올리기 클라이언트, 기록 동기화 큐
-- **숏폼 자동 생성** — ffmpeg 로 조리 단계 장면을 세로 영상으로 렌더링, 스타일 8종, TTS 해설
-- **SNS 자동 게시** — Blogger · YouTube Shorts · Instagram · 네이버 카페 OAuth 연동
-- **QA** — 출시 전 앱·서버 결함 수정, 실기기 QA 목록 작성과 버전 출시
+🏆 SSAFY 특화 프로젝트 우수상<br>
+🎪 FLY ASIA 2026 박람회 부스 시연
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/yeaseunglee96/cookingtable"><img src="assets/cookingtable.jpg" alt="쿠킹테이블 홈, AI 가 나눈 조리 단계, 숏폼 공유 글 만들기 화면"></a>
 
-`Expo` `React Native` `TypeScript` `Spring Boot` `PostgreSQL` `ffmpeg` `Gemini` `VLM` `Python`
+**[쿠킹테이블](https://github.com/yeaseunglee96/cookingtable)** · 요리 영상을 AI 가 단계별로 나누는 앱<br>
+<sub>2026.10 ~ 11 · 6인 팀 · SSAFY 자율 프로젝트(조리 로봇 기업 연계)</sub>
 
----
+요리 영상을 찍으면 AI 가 조리 단계를 나누고, 결과를 블로그 글과 숏폼으로 [YouTube](https://www.youtube.com/@cookingtablekr) · [Blogger](https://robotable-cookingtable.blogspot.com/) 등에 자동 게시합니다.
 
-## 🌸 가볼래 GABOLLE — [`yeaseunglee96/gabolle`](https://github.com/yeaseunglee96/gabolle)
+**맡은 역할** 앱(대용량 영상 청크 업로드), 앱 서버(인증 · 기록 API · 숏폼 렌더러 · SNS 4채널 게시), AI 비용 절감안 검증
 
-> 부산을 처음 찾은 여행자를 위한 로컬 여행 앱 — 조건만 말하면 일정을 짜 주고, 현장에서 길·통역·편의시설까지 돕는다
+🏆 SSAFY 자율 프로젝트 우수상
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/yeaseunglee96/bbiyong"><img src="assets/bbiyong.jpg" alt="삐용 관제 웹의 순찰 구역 3D 지도와 로봇 상태 화면"></a>
 
-[![App Store](https://img.shields.io/badge/App_Store-출시-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6811252919)
-[![Google Play](https://img.shields.io/badge/Google_Play-출시-34A853?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.gabolle.app)
-[![Web](https://img.shields.io/badge/Web-gabolle.kr-E5484D?style=flat-square&logo=googlechrome&logoColor=white)](https://gabolle.kr)
+**[삐용](https://github.com/yeaseunglee96/bbiyong)** · 공장 화재 감시 순찰 로봇 관제 웹<br>
+<sub>2026.07 ~ 08 · 6인 팀 · SSAFY 공통 프로젝트</sub>
 
-**SSAFY 특화 프로젝트** · 2026.08 – 2026.10 · 6인 · 맡은 일: **인프라 · 배포 · QA (+ 백엔드)** · 커밋 약 2,800개
+사람이 없는 시간에 공장을 순찰하며 화재와 과열을 감지하는 로봇과, 이를 지켜보는 관제 웹입니다.
 
-- **배포 파이프라인** — MR 이 머지되면 검사(타입·단위 시험·번역·백엔드 시험)를 거쳐 서버까지 자동 배포되는 GitLab CI/CD 를 만들고 운영, GitHub Actions 이전 준비
-- **서버 인프라** — AWS EC2 위 Docker 로 백엔드·PostgreSQL·Redis·웹 운영, 도메인·HTTPS·메일 발송 연결
-- **앱 출시** — Expo(EAS) 빌드, App Store 심사 대응·재제출, Google Play 비공개 테스트 → 프로덕션 출시(1.0.5)
-- **대중교통 길 안내** — 시각표가 없는 부산 버스를 배차간격으로 계산하는 탐색에 여러 번 환승·버스↔지하철 걷기 환승·경전철/동해선을 더해, 카카오맵 대비 12구간 중 11구간을 ±7분 안으로
-- **장소 데이터 품질** — 공공데이터로 영업시간 394곳 채움, 행정안전부 인허가 자료로 폐업 178곳·전국 프랜차이즈 309곳 정리
-- **QA** — 실기기(Android·iOS)·웹 5개 언어 전수 점검 → 수정 → 배포
+**맡은 역할** 관제 웹 프론트엔드(실시간 연결 · 원격 조작 · 지도 좌표 · 화재 경보), 기획, 최종 발표
 
-`Spring Boot` `PostgreSQL` `Redis` `Docker` `AWS EC2` `GitLab CI/CD` `GitHub Actions` `Expo` `React Native` `TypeScript` `공공데이터`
+🏆 SSAFY 공통 프로젝트 우수상
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/yeaseunglee96/new-ddokdak"><img src="assets/ddokdak.jpg" alt="똑닥 로고: 내 손 안의 금융 주치의"></a>
 
----
+**[똑닥](https://github.com/yeaseunglee96/new-ddokdak)** · 지식 그래프 기반 AI 금융 코칭 플랫폼<br>
+<sub>2인 팀</sub>
 
-## 🚨 삐용 BBIYONG — [`yeaseunglee96/bbiyong`](https://github.com/yeaseunglee96/bbiyong)
+퀴즈로 금융 지식을 진단하고, 지식 그래프와 자산 정보를 함께 분석해 맞춤 자산 처방전을 줍니다.
 
-> CCTV 와 순찰 로봇으로 화재를 먼저 찾는 통합 관제 시스템 — AI 가 불꽃·연기를 감지하면 로봇이 현장을 확인하고 관제 화면에 알린다
+**맡은 역할** Vue 3 프론트엔드 전체 설계 · 구현, ERD 설계 · DB 모델링, 커뮤니티 게시글, 예금 · 적금 비교 API 연동
 
-**SSAFY 공통 프로젝트** · 2026.07 – 2026.08 · 6인 · 맡은 일: **기획 · 프론트엔드**
+<br>
 
-- **기획** — 서비스 기획서·기능명세서, 관제 시나리오
-- **프론트엔드** — CCTV·로봇 상태와 화재 알림을 한 화면에서 보는 관제 대시보드
+**그 밖의 프로젝트**
 
-`React` `TypeScript` `three.js` `HLS` `WebSocket(STOMP)` `Spring Boot` `ROS 2` `YOLO`
+**[LOCAL_ROUTE_DEMO](https://github.com/yeaseunglee96/LOCAL_ROUTE_DEMO)** · 가볼래 기획 검증용 여행 코스 추천 MVP<br>
+<sub>TypeScript · Prisma</sub>
 
----
+**[pin_travel_demo](https://github.com/yeaseunglee96/pin_travel_demo)** · 위치에 흔적을 남기는 소셜 트래블 맵<br>
+<sub>JavaScript · 3D 지구본 · OpenStreetMap</sub>
 
-## 💊 똑닥 Ddokdak — [`yeaseunglee96/new-ddokdak`](https://github.com/yeaseunglee96/new-ddokdak)
+**[algorithms](https://github.com/yeaseunglee96/algorithms)** · 파이썬 알고리즘 풀이(SWEA · 백준)
+</td>
+</tr>
+</table>
 
-> 금융 입문자를 위한 AI 금융 코칭 플랫폼 — 퀴즈로 금융 지식을 진단하고, 지식 그래프와 자산 정보를 함께 분석해 맞춤 자산 처방전을 준다
+<br>
 
-**SSAFY 프로젝트** · 2인 · 맡은 일: **프론트엔드 · DB · API**
+### 해결한 문제와 트러블슈팅
 
-- **프론트엔드** — Vue 3 SPA 전체 설계·구현, UI/UX 디자인 시스템, 자산 포트폴리오 대시보드
-- **DB** — ERD 설계와 DB 모델링
-- **기능** — 커뮤니티 게시글 CRUD, 금융감독원 예금·적금 상품 비교 API 연동
+<sub>제목을 누르면 문제, 원인, 해결, 결과 순서로 볼 수 있습니다.</sub>
 
-`Vue 3` `TypeScript` `Vite` `Tailwind CSS` `Pinia` `Django` `DRF` `MySQL` `D3.js`
+<details>
+<summary><b>배포 중 서비스가 5분 멈추던 문제</b> · 가볼래</summary>
+<br>
 
----
+**문제** 번호가 낮은 DB 마이그레이션이 늦게 머지되면 Flyway 가 앱 기동을 거부했는데, 파이프라인은 기존 컨테이너를 내린 뒤에야 이를 알아 서비스가 멈췄습니다(9/15 · 9/17).<br>
+**원인** 마이그레이션 충돌을 배포 전에 확인하는 단계가 없었고, 새 빌드를 헬스체크 전에 `:latest` 로 태그해 두 번 연속 실패하면 롤백할 이미지까지 깨지는 구조였습니다.<br>
+**해결** 배포 잠금 직후 운영 DB 의 적용 이력과 저장소 마이그레이션을 비교해 충돌이면 컨테이너를 내리기 전에 중단하게 했습니다. 새 버전은 `:candidate` 로 받아 헬스체크를 통과해야 `:latest` 로 올립니다.<br>
+**결과** 도입 다음 날 실제로 1건을 거부했고, 이후 10/21까지 같은 원인의 중단은 0건이었습니다.
 
-## 🗂 다른 프로젝트
+`Jenkins` `Docker` `Flyway`
+</details>
 
-| 프로젝트 | 한 줄 소개 | 기술 |
+<details>
+<summary><b>휴대폰에서만 사진이 올라가지 않던 문제</b> · 가볼래</summary>
+<br>
+
+**문제** PC 에서는 되는데 앱에서는 사진이 한 장도 올라가지 않았습니다.<br>
+**원인** nginx 로그에 POST 가 0건이라 앱 쪽 문제임을 먼저 확인했습니다. 처음엔 사진 크기 문제로 봤지만 틀렸고, 실패 원인을 화면에 띄우는 진단 코드를 넣어 Expo fetch 의 FormData 처리 문제를 찾았습니다.<br>
+**해결** 업로드를 XHR + Blob 방식으로 바꿨습니다. 같은 방식으로 안드로이드 인증서 체인 문제(openssl 로 확인)와 App Store 로그인 반려(심사 시각의 nginx 403 기록으로 재현)도 고쳤습니다.<br>
+**결과** Google Play · App Store 에 출시했습니다.
+
+`React Native` `nginx` `openssl`
+</details>
+
+<details>
+<summary><b>챗봇이 없는 장소를 지어내던 문제 (hit@5 0.65 → 0.74)</b> · 가볼래</summary>
+<br>
+
+**문제** 여행 챗봇이 장소 DB 에 없는 가게를 추천할 수 있었습니다.<br>
+**원인** 초안 50문항으로 잰 hit@5 0.92 를 믿지 않고, 정답을 직접 확정한 6개 언어 150문항으로 다시 재 보니 0.65 였습니다. 장소의 67~75% 에 외국어 이름 · 설명이 없어 외국어 질문에 약했습니다.<br>
+**해결** 빈 외국어 정보를 번역으로 채우고 BM25 키워드 검색을 섞었습니다. 검색한 장소 밖의 답은 서버가 버리고, 이름 · 설명은 DB 값으로 채웁니다.<br>
+**결과** hit@5 0.74(이전 대비 95% 구간 +0.04~+0.14). 파인튜닝도 실험했지만 더 단순한 이 방식이 점수가 높아 운영에는 넣지 않았습니다(프로젝트 종료 후 개인 작업).
+
+`Python` `다국어 임베딩` `Gemini API`
+</details>
+
+<details>
+<summary><b>같은 출금이 두 번 지급될 수 있던 문제</b> · 쿠킹테이블</summary>
+<br>
+
+**문제** 1분 주기 송금 스케줄러와 운영자의 "지금 보내기"가 같은 출금을 동시에 처리하면, 둘 다 성공으로 판단해 지급사에 두 번 보낼 수 있었습니다.<br>
+**원인** 상태를 확인하는 일과 바꾸는 일이 나뉘어 있어, 동시에 들어온 두 요청이 모두 통과했습니다.<br>
+**해결** 이미 적용된 마이그레이션은 건드리지 않고 V17 을 추가해, `approved` 인 행을 실제로 `sending` 으로 바꾼 한 쪽만 보내도록 UPDATE 한 문장으로 선점하게 했습니다.<br>
+**결과** 서버 테스트 163개가 통과했습니다. 두 요청을 동시에 보내는 재현 테스트는 아직 없습니다.
+
+`PostgreSQL` `Flyway`
+</details>
+
+<details>
+<summary><b>AI 비용 절감안을 실제 모델로 검증하고 도입하지 말자고 제안</b> · 쿠킹테이블</summary>
+<br>
+
+**문제** 시뮬레이션에서는 VLM 에 보내는 프레임을 줄여도 정확도가 거의 유지된다는 내 절감안이 좋아 보였습니다.<br>
+**원인 확인** 영상 16편 · 경계 286개로 조건을 고정하고 실제 Gemini 를 927회 호출해 비교했습니다. 같은 영상 안 경계는 독립이 아니어서 영상 단위 부트스트랩 2,000회로 95% 구간을 봤습니다. 놓친 경계는 프레임 미선택 54% · 판독 오류 38% · 매칭 규칙 8% 였습니다.<br>
+**해결** 원인을 피한 수정안도 재현율 손실이 우연으로 설명되지 않았고, 기업 요구가 "단계 누락 없이"여서 스스로 미채택을 제안했습니다.<br>
+**결과** 토큰 −22% 대신 F1 0.709 → 0.683(−0.026, 95% 구간 −0.047~−0.005). 시뮬레이션이 실제 손실을 약 2배 과소평가한다는 것을 확인했습니다.
+
+`Python` `Gemini API` `부트스트랩`
+</details>
+
+<details>
+<summary><b>야간 관제 화면이 하룻밤 11~12번 끊기던 문제</b> · 삐용</summary>
+<br>
+
+**문제** 내가 만든 60분 무입력 자동 로그아웃을 12시간 야간 근무에 대입하니, 하룻밤 11~12번 관제 화면이 끊기는 구조였습니다.<br>
+**원인** 보안 정책을 관제 화면의 실제 사용 방식(사람이 보기만 하는 시간이 긺)에 맞추지 않았습니다.<br>
+**해결** 로그아웃 대신 조작만 잠그고 영상 · 지도 · 경보 · 실시간 연결은 유지했습니다. 잠긴 채 12시간이 지나면(근무 교대) 로그아웃합니다. 함께 메시지 타입을 서버 코드와 대조해 정의하고 TypeScript strict 로 옮겨 실제 결함 9건을 찾았습니다.<br>
+**결과** 야간 강제 로그아웃 11~12번 → 0번.
+
+`React` `TypeScript strict` `STOMP`
+</details>
+
+<br>
+
+### 사용 기술
+
+| 분야 | 기술 | 프로젝트 |
 |---|---|---|
-| [LOCAL_ROUTE_DEMO](https://github.com/yeaseunglee96/LOCAL_ROUTE_DEMO) | 가볼래 기획을 검증한 로컬 여행 코스 추천 통합 MVP | TypeScript · Prisma |
-| [pin_travel_demo](https://github.com/yeaseunglee96/pin_travel_demo) | TRACE — 위치에 사진·메시지를 남기고 흔적으로 코스를 추천받는 소셜 트래블 맵 | JavaScript · 3D 지구본 · OpenStreetMap |
-| [ddokdak](https://github.com/yeaseunglee96/ddokdak) | 똑디 v1 — 같은 서비스의 디자인 제작용 초기 버전 | Vue · Python |
+| 인프라 · 배포 | Jenkins · Docker · nginx · AWS EC2 · GitLab CI | 가볼래 |
+| 백엔드 | Spring Boot · PostgreSQL · Flyway | 쿠킹테이블 · 가볼래 |
+| 앱 | React Native (Expo) | 쿠킹테이블 · 가볼래 |
+| 웹 프론트엔드 | React · Vue 3 · TypeScript · STOMP | 삐용 · 똑닥 |
+| AI · 데이터 | Python · Gemini API · 다국어 임베딩 · RAG · SQL | 쿠킹테이블 · 가볼래 |
+| 협업 | GitLab · GitHub · Jira · Claude Code | 전체 |
 
-## 📚 공부 기록
+<br>
 
-- [algorithms](https://github.com/yeaseunglee96/algorithms) — 파이썬 알고리즘 풀이(SWEA · 백준), 스파르타 클럽 과제
+### 프로젝트 밖에서 한 일
+
+- SSAFY 부울경 캠퍼스 지역대표 — 활동비 지원 · e-book 대출 권수 확대를 건의해 실현
+- 15 · 16기 멘토링 13개 팀 운영 — 질문 39개를 문답 카드뉴스 20개로 정리해 16기 전체 공유
+- FLY ASIA 2026 박람회 — 가볼래 부스 시연 · 시연 영상 제작
