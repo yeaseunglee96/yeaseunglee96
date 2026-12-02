@@ -12,6 +12,25 @@
 
 ---
 
+## 🍳 쿠킹테이블 Cooking Table — [`yeaseunglee96/cookingtable`](https://github.com/yeaseunglee96/cookingtable)
+
+> 요리하면서 찍으면 레시피 카드가 완성되는 앱 — AI 가 조리 영상을 단계별로 나누고, 블로그 글과 숏폼으로 자동 게시한다
+
+[![YouTube](https://img.shields.io/badge/YouTube-Shorts_자동_게시-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@cookingtablekr)
+[![Blogger](https://img.shields.io/badge/Blogger-글_자동_게시-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://robotable-cookingtable.blogspot.com/)
+
+**SSAFY 자율 프로젝트(기업 연계)** · 2026.10 – 2026.11 · 6인 · 맡은 일: **연구(S2 프레임 선별) · 앱 · 숏폼 · SNS 게시 · QA**
+
+- **영상 분석 연구** — VLM 에 보낼 프레임을 줄이는 규칙을 시뮬레이션으로 제안한 뒤, 실제 Gemini 판독(310회·617회)과 짝 부트스트랩으로 검증해 시뮬레이션이 손실을 약 2배 과소평가함을 확인하고 기각
+- **앱** — 기획서 작성, PWA → Expo(React Native) 전환, 16MB 조각 이어 올리기 클라이언트, 기록 동기화 큐
+- **숏폼 자동 생성** — ffmpeg 로 조리 단계 장면을 세로 영상으로 렌더링, 스타일 8종, TTS 해설
+- **SNS 자동 게시** — Blogger · YouTube Shorts · Instagram · 네이버 카페 OAuth 연동
+- **QA** — 출시 전 앱·서버 결함 수정, 실기기 QA 목록 작성과 버전 출시
+
+`Expo` `React Native` `TypeScript` `Spring Boot` `PostgreSQL` `ffmpeg` `Gemini` `VLM` `Python`
+
+---
+
 ## 🌸 가볼래 GABOLLE — [`yeaseunglee96/gabolle`](https://github.com/yeaseunglee96/gabolle)
 
 > 부산을 처음 찾은 여행자를 위한 로컬 여행 앱 — 조건만 말하면 일정을 짜 주고, 현장에서 길·통역·편의시설까지 돕는다
@@ -46,13 +65,26 @@
 
 ---
 
+## 💊 똑닥 Ddokdak — [`yeaseunglee96/new-ddokdak`](https://github.com/yeaseunglee96/new-ddokdak)
+
+> 금융 입문자를 위한 AI 금융 코칭 플랫폼 — 퀴즈로 금융 지식을 진단하고, 지식 그래프와 자산 정보를 함께 분석해 맞춤 자산 처방전을 준다
+
+**SSAFY 프로젝트** · 2인 · 맡은 일: **프론트엔드 · DB · API**
+
+- **프론트엔드** — Vue 3 SPA 전체 설계·구현, UI/UX 디자인 시스템, 자산 포트폴리오 대시보드
+- **DB** — ERD 설계와 DB 모델링
+- **기능** — 커뮤니티 게시글 CRUD, 금융감독원 예금·적금 상품 비교 API 연동
+
+`Vue 3` `TypeScript` `Vite` `Tailwind CSS` `Pinia` `Django` `DRF` `MySQL` `D3.js`
+
+---
+
 ## 🗂 다른 프로젝트
 
 | 프로젝트 | 한 줄 소개 | 기술 |
 |---|---|---|
 | [LOCAL_ROUTE_DEMO](https://github.com/yeaseunglee96/LOCAL_ROUTE_DEMO) | 가볼래 기획을 검증한 로컬 여행 코스 추천 통합 MVP | TypeScript · Prisma |
 | [pin_travel_demo](https://github.com/yeaseunglee96/pin_travel_demo) | TRACE — 위치에 사진·메시지를 남기고 흔적으로 코스를 추천받는 소셜 트래블 맵 | JavaScript · 3D 지구본 · OpenStreetMap |
-| [new-ddokdak](https://github.com/yeaseunglee96/new-ddokdak) | 똑닥 v2 — 지식 그래프 기반 AI 금융 코칭(퀴즈 진단 → 자산 처방전) | Python · TypeScript |
 | [ddokdak](https://github.com/yeaseunglee96/ddokdak) | 똑디 v1 — 같은 서비스의 디자인 제작용 초기 버전 | Vue · Python |
 
 ## 📚 공부 기록
